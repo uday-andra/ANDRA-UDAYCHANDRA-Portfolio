@@ -21,7 +21,7 @@ import {
   FaTag,
 } from "react-icons/fa";
 
-import resumePdf from "../assets/ANDRA-UDAYCHANDRA_Resume.pdf";
+import resumePdf from "../assets/Andra_Udaychandra_Resume_FSD.pdf";
 
   //  CONTACT DATA
 const CONTACT_DETAILS = [
