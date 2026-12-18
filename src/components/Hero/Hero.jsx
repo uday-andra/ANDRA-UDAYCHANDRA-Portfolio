@@ -23,7 +23,7 @@ import {
 } from "react-icons/si";
 
 import avatarSrc from "../../assets/Selfie_Image.jpg";
-import resumePdf from "../../assets/ANDRA-UDAYCHANDRA_Resume.pdf";
+import resumePdf from "../../assets/Andra_Udaychandra_Resume_FSD.pdf";
 
 const TECH_STACK = [
   {
@@ -97,7 +97,7 @@ const HERO_ROLES = [
     className: "hero-role--blue",
   },
   {
-    text: "I'm Full Stack Java Developer",
+    text: "I'm Java Full Stack Developer",
     className: "hero-role--purple",
   },
   {
@@ -105,11 +105,11 @@ const HERO_ROLES = [
     className: "hero-role--pink",
   },
   {
-    text: "I'm Java Developer",
+    text: "I'm Backend Developer",
     className: "hero-role--orange",
   },
   {
-    text: "I'm React Developer",
+    text: "I'm Frontend Developer",
     className: "hero-role--cyan",
   },
 ];
