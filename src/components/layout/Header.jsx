@@ -19,7 +19,7 @@ import {
 } from "react-icons/fa";
 
 import avatarSrc from "../../assets/Selfie_Image.jpg";
-import resumePdf from "../../assets/ANDRA-UDAYCHANDRA_Resume.pdf";
+import resumePdf from "../../assets/Andra_Udaychandra_Resume_FSD.pdf";
 
 import { useTheme } from "../../context/ThemeContext";
 
